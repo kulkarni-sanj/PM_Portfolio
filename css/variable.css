@@ -1,0 +1,141 @@
+/* ==========================================
+   COLORS
+========================================== */
+
+:root{
+
+    --color-bg:#050505;
+    --color-surface:#101010;
+
+    --color-text:#F5F5F5;
+    --color-text-secondary:#A1A1AA;
+
+    --color-border:rgba(255,255,255,.08);
+
+    --color-accent:#8ECAE6;
+
+    --color-white:#FFFFFF;
+
+}
+
+/* ==========================================
+   TYPOGRAPHY
+========================================== */
+
+:root{
+
+    --font-heading:'Instrument Serif', serif;
+
+    --font-body:'Inter', sans-serif;
+
+    --font-mono:'IBM Plex Mono', monospace;
+
+}
+
+/* ==========================================
+   FONT SIZES
+========================================== */
+
+:root{
+
+    --fs-xs:.8rem;
+
+    --fs-sm:.95rem;
+
+    --fs-md:1rem;
+
+    --fs-lg:1.2rem;
+
+    --fs-xl:2rem;
+
+    --fs-2xl:3rem;
+
+    --fs-3xl:4.5rem;
+
+    --fs-hero:5.5rem;
+
+}
+
+/* ==========================================
+   FONT WEIGHTS
+========================================== */
+
+:root{
+
+    --fw-light:300;
+
+    --fw-regular:400;
+
+    --fw-medium:500;
+
+    --fw-semibold:600;
+
+    --fw-bold:700;
+
+}
+
+/* ==========================================
+   SPACING
+========================================== */
+
+:root{
+
+    --space-1:4px;
+
+    --space-2:8px;
+
+    --space-3:16px;
+
+    --space-4:24px;
+
+    --space-5:32px;
+
+    --space-6:48px;
+
+    --space-7:72px;
+
+    --space-8:96px;
+
+    --space-9:120px;
+
+}
+
+/* ==========================================
+   BORDER RADIUS
+========================================== */
+
+:root{
+
+    --radius-sm:8px;
+
+    --radius-md:16px;
+
+    --radius-lg:24px;
+
+    --radius-pill:999px;
+
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+:root{
+
+    --container-width:1280px;
+
+}
+
+/* ==========================================
+   TRANSITIONS
+========================================== */
+
+:root{
+
+    --transition-fast:.2s ease;
+
+    --transition-medium:.35s ease;
+
+    --transition-slow:.6s ease;
+
+}
